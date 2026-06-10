@@ -18,7 +18,7 @@ Si algo cambia en la marca o en los procesos, este repo es donde se registra.
 
 ## Estructura
 
----
+```
 harvi-core/
 │
 ├── brand/                  # Brand system completo
@@ -48,8 +48,8 @@ harvi-core/
 │   └── generate-proposal.js
 │
 └── clients/                # (opcional) Docs organizados por cliente
-└── san-vicente/
----
+    └── san-vicente/
+```
 
 ## Cómo usar este repo
 
